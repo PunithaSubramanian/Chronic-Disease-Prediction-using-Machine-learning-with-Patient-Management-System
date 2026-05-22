@@ -1,0 +1,39 @@
+{
+  "features": [
+    "age",
+    "bmi",
+    "glucose",
+    "blood_pressure",
+    "cholesterol",
+    "hemoglobin",
+    "creatinine",
+    "alt",
+    "oxygen_saturation",
+    "fever",
+    "fatigue",
+    "weight_loss",
+    "frequent_urination",
+    "chest_pain",
+    "shortness_of_breath",
+    "wheezing",
+    "nausea",
+    "jaundice",
+    "swelling",
+    "smoking",
+    "alcohol",
+    "family_history",
+    "gender"
+  ],
+  "classes": [
+    "Asthma",
+    "Chronic Kidney Disease",
+    "Diabetes",
+    "Healthy",
+    "Heart Disease",
+    "Hypertension",
+    "Liver Disease"
+  ],
+  "model": "GradientBoosting",
+  "accuracy": 0.9693,
+  "scaled": true
+}
